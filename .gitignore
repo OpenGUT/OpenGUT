@@ -65,6 +65,7 @@ MANIFEST
 
 # Zephyr / Nordic build output
 /Firmware/Firmware_Button_based_selection/Button_Based/
+/Firmware/Firmware_UI_based_selection/UI_Based/
 
 # PyInstaller
 #  Usually these files are written by a python script from a template
