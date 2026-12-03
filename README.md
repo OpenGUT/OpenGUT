@@ -47,8 +47,9 @@ OpenGut has been technically evaluated for:
 - Interactive media and immersive experiences
 - Biofeedback and wearable computing
 
-## 🔓 Open Source Vision
-OpenGut aims to lower the barrier to entry in gut-computer interaction research by providing a fully open, reproducible, and extensible platform for the community.
+## 🔓 License
+- Software, Firmware: (MIT License)[https://spdx.org/licenses/MIT.html]
+- Hardware design: (CERN-OHL-P License)[https://spdx.org/licenses/CERN-OHL-P-2.0.html]
 
 
 ## 🤝 Contributions
