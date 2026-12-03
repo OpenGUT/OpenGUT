@@ -52,6 +52,28 @@ OpenGut has been technically evaluated for:
 - Hardware design: [CERN-OHL-P License](https://spdx.org/licenses/CERN-OHL-P-2.0.html)
 
 
+## Research Publications
+We published our project as a research paper.
+It would be appreciated if you cite our work!
+```
+@inproceedings{10.1145/3830398.3830700,
+author = {Mysan, Muftee and Ramesh, Soundarya and Cleveland, Peter and Hajika, Ryo and Nguyen, Mia Huong and Huber, Jochen and Obrist, Marianna and Nanayakkara, Suranga},
+title = {OpenGut: An Open-Source Platform for Gut-Computer Interaction Research},
+year = {2026},
+isbn = {9798400728563},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3830398.3830700},
+doi = {10.1145/3830398.3830700},
+booktitle = {Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology},
+articleno = {229},
+numpages = {9},
+keywords = {Gut-computer interaction, open-source platform, bowel sounds},
+location = {Detroit, Michigan, USA},
+series = {UIST '26}
+}
+```
+
 ## 🤝 Contributions
 We welcome contributions from researchers, engineers, and designers interested in advancing gut-based interaction systems.
 
