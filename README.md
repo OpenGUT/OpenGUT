@@ -48,8 +48,8 @@ OpenGut has been technically evaluated for:
 - Biofeedback and wearable computing
 
 ## 🔓 License
-- Software, Firmware: (MIT License)[https://spdx.org/licenses/MIT.html]
-- Hardware design: (CERN-OHL-P License)[https://spdx.org/licenses/CERN-OHL-P-2.0.html]
+- Software, Firmware: [MIT License](https://spdx.org/licenses/MIT.html)
+- Hardware design: [CERN-OHL-P License](https://spdx.org/licenses/CERN-OHL-P-2.0.html)
 
 
 ## 🤝 Contributions
